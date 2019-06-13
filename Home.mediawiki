@@ -1,0 +1,29 @@
+Welcome to JST3 Wiki!
+
+== What is JST3? ==
+JST3 is multipurpose tech mod that is mainly used for our custom modpacks.
+
+== Features ==
+=== Machines ===
+*Processing Machines (ex. Molecular Separator, Assembler, Electric Furnace etc.)
+*Generators (ex. Furnace, Solar, Diesel, Gas, Steam, Naquadah etc.)
+*Grid-Tie Inverter and Direct Current Generators
+*Multi-Block Machines (ex. Super-heated Furnace, Coke Oven, Oil Refinery, Fusion Reactor etc.)
+=== Supported Mods ===
+*IC2
+*Thermal Expansion
+*Immersive Engineering
+*Forestry
+*Railcraft
+*Industrial Foregoing
+*JEI
+*CraftTweaker 2
+*Better With Mods
+*Thaumcraft 6
+*Applied Energistics 2
+*Tinkers' Construct
+*Tough As Nails
+*The One Probe
+*Advanced Rocketry
+*Ender IO
+*GregTech CE - planned
